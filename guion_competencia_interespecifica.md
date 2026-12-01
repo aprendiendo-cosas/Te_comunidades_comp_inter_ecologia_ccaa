@@ -252,6 +252,32 @@ En los extremos del gradiente, la otra especie apenas molesta, porque su nicho e
 
 En la realidad no existe una línea nítida que separe a ambas especies, sino un gradiente. Un conejo marrón puede subir a comer hierba de altura intermedia y encontrarse con un conejo blanco que lo expulse o lo estorbe; en ese caso hay competencia interespecífica. Sin embargo, a cada conejo le perjudican más los de su propia especie, porque comen una hierba más parecida a la suya. A medida que se asciende por la ladera, la proporción de conejos blancos aumenta, y a medida que se desciende, la de marrones. Esta situación, a diferencia de la anterior, sí se observa en la naturaleza.
 
+
+
+#### 3.3.4 Coexistencia inestable
+
+Queda un último caso en el que las isoclinas también se cruzan, pero el punto de equilibrio que hay en el cruce es inestable: en lugar de atraer las trayectorias del sistema, como en la coexistencia estable, las aleja. Para simularlo, volvemos a la ladera, aunque ahora casi toda ella es zona intermedia: la parte alta y la parte baja, donde cada especie come sin competidor, son muy estrechas. Además, en la zona compartida cada conejo estorba mucho más a los de la otra especie que a los de la suya. Podemos imaginar que los conejos marrones expulsan a los blancos de los mejores pastos y que los blancos hacen lo mismo con los marrones, mientras que entre conejos del mismo color se toleran. Los coeficientes de competencia son, por tanto, mayores que 1 (en el simulador, α = β = 1,35).
+
+En esta situación, las isoclinas se cruzan al revés que en la coexistencia estable: cada una corta el eje de su propia especie por encima del corte de la otra isoclina. La razón es que lo que más limita a cada especie no son los individuos de la suya, sino los de la otra. Dicho de otra forma, la competencia interespecífica pesa más que la intraespecífica. Formalmente, la coexistencia inestable se produce cuando se cumplen a la vez:
+
+$$
+\alpha > \frac{K_1}{K_2} \qquad \text{y} \qquad \beta > \frac{K_2}{K_1}
+$$
+
+![Coexistencia inestable](https://raw.githubusercontent.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/main/imagenes/fig7_coexistencia_inestable.svg)
+
+*Figura 7. Coexistencia inestable (α = β = 1,35, K₁ = K₂ = 45). Izquierda: las isoclinas se cruzan en un equilibrio inestable (círculo blanco). La separatriz (línea discontinua) divide el plano en dos: las trayectorias que parten por debajo de ella acaban en el equilibrio en el que solo queda el conejo marrón, y las que parten por encima, en el que solo queda el blanco (círculos negros). Derecha: evolución temporal desde el punto amarillo, con algo más de conejos marrones que blancos.*
+
+Al poner en marcha el modelo, el resultado ya no es siempre el mismo: depende del punto de partida. Existe un punto de equilibrio en el cruce de las dos isoclinas, pero es inestable. Si el sistema estuviera exactamente en él, se mantendría, pero cualquier pequeña desviación lo aleja, como una canica colocada sobre la cresta de un tejado. Por ese punto pasa una línea, la **separatriz**, que divide el plano en dos regiones. Desde cualquier combinación situada por debajo de ella, el sistema acaba en un equilibrio estable con solo conejos marrones (N₁ = K₁); desde cualquier combinación situada por encima, en otro con solo conejos blancos (N₂ = K₂). Representado frente al tiempo, ambas poblaciones crecen al principio; después, la que partía en desventaja empieza a decrecer y desaparece, mientras que la otra alcanza su capacidad de carga.
+
+Con los parámetros de la figura, que son iguales para las dos especies, la separatriz es la diagonal N₁ = N₂, de modo que gana la especie que parte con más individuos. Por eso el simulador describe este caso como «gana la que llega primero». Si los parámetros favorecen a una de las especies, la separatriz se inclina y la otra necesita partir con una ventaja mayor para imponerse. El contraste con la exclusión competitiva del apartado 3.3.1 es claro. Allí ganaba siempre la misma especie, fueran cuales fueran las abundancias iniciales. Aquí los parámetros solo indican que una especie excluirá a la otra, pero no cuál: eso lo deciden las abundancias de partida.
+
+La ladera ayuda a entender por qué los coeficientes son mayores que 1. Cuando una especie, además de comer lo mismo que la otra, la expulsa o la agrede, cada uno de sus individuos perjudica a la otra especie más que un individuo de esta. Como se vio al hablar del coeficiente fenomenológico, la territorialidad y la agresividad elevan el valor de α y β. Sobre el terreno, cabe esperar que una especie ocupe la zona compartida sin mezcla y que la otra quede relegada a su franja exclusiva. Si la ladera se repitiera en varios valles, cada uno podría acabar dominado por una especie distinta, según cuál llegara antes o en mayor número. Esta distribución es una interpretación del mecanismo, no un resultado del modelo, que no es espacial.
+
+Este caso es el reverso de la coexistencia estable. Allí lo que impedía crecer a los conejos marrones eran, sobre todo, los propios conejos marrones. Aquí es, sobre todo, la otra especie. Cuando la competencia interespecífica pesa más que la intraespecífica, la coexistencia solo dura mientras el sistema permanezca en el equilibrio inestable, y en la naturaleza eso no ocurre: cualquier fluctuación la rompe. Lo que observamos son, de nuevo, las consecuencias. Un ejemplo clásico de laboratorio son los escarabajos de la harina *Tribolium castaneum* y *T. confusum*, estudiados por Park: en determinadas condiciones de temperatura y humedad, unas veces ganaba una especie y otras la otra, y el desenlace dependía en parte de las abundancias iniciales. En ellos, la depredación de huevos y pupas de una especie por la otra hace que la competencia interespecífica sea muy intensa.
+
+
+
 ### 3.4 Síntesis
 
 Dos ideas resumen este tema. La primera es metodológica: la competencia interespecífica se estudia transformando los individuos de la especie competidora en individuos equivalentes de la propia, mediante el coeficiente de competencia, y añadiéndolos al freno de la ecuación logística. La segunda es ecológica: la coexistencia entre especies es estable cuando la competencia intraespecífica pesa más que la interespecífica. Cuando los nichos son idénticos, una especie excluye a la otra, y lo que observamos en la naturaleza son las consecuencias de esa exclusión más que la competencia en sí.

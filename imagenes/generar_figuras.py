@@ -369,7 +369,7 @@ def fig4():
     s.save("fig4_dos_isoclinas.svg", "Las dos isoclinas de crecimiento cero superpuestas, con las regiones y los vectores de cambio")
 
 
-def two_panel(P, starts, ts_start, t_max, name, title, iso_off):
+def two_panel(P, starts, ts_start, t_max, name, title, iso_off, separatrix=False):
     W, H = 1040, 470
     s = SVG(W, H)
     M = 1.12 * max(P["K1"], P["K2"], P["K1"] / P["a"], P["K2"] / P["b"])
@@ -380,6 +380,10 @@ def two_panel(P, starts, ts_start, t_max, name, title, iso_off):
     p.field(P)
     p.isoline(P["K1"], P["a"], 1, C1)
     p.isoline(P["K2"], P["b"], 2, C2)
+    if separatrix:
+        # Con parámetros simétricos (K1 = K2, α = β) la separatriz es la diagonal N1 = N2.
+        s.line(p.X(0), p.Y(0), p.X(M), p.Y(M), MUTED, 1.6, "7 6", "butt")
+        s.text("separatriz", p.X(M * .80), p.Y(M * .80) - 4, MUTED, 13, 700, "end", box=True)
     for st in starts:
         if st != ts_start:
             p.traj(simulate(*st, P, t_max), "rgba(17,24,39,.32)", 2, start=False)
@@ -417,6 +421,15 @@ def fig6():
               ((30, -40), (60, -30)))
 
 
+def fig7():
+    """Coexistencia inestable: gana la que parte con ventaja (preajuste «coexistencia inestable» del simulador)."""
+    P = dict(K1=45, K2=45, a=1.35, b=1.35, r1=1, r2=1)
+    starts = [(10, 14), (44, 48), (48, 44), (14, 10)]
+    two_panel(P, starts, (14, 10), 30, "fig7_coexistencia_inestable.svg",
+              "Coexistencia inestable: isoclinas que se cruzan en un equilibrio inestable, trayectorias y serie temporal",
+              ((-200, -60), (40, -8)), separatrix=True)
+
+
 if __name__ == "__main__":
-    for fig in (fig1, fig2, fig3, fig4, fig5, fig6):
+    for fig in (fig1, fig2, fig3, fig4, fig5, fig6, fig7):
         fig()

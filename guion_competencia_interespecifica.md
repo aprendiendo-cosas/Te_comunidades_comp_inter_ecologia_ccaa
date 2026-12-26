@@ -6,7 +6,7 @@
 > + **_Autor_**: Curro Bonet-García (fjbonet@uco.es)
 > + **Duración**: Aproximadamente 2 horas.
 
-![portada](https://raw.githubusercontent.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/2025_2026/imagenes/competencia_inter.png)
+![portada](https://raw.githubusercontent.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/2026_2027/imagenes/competencia_inter.png)
 
 [TOC]
 
@@ -48,7 +48,7 @@ Esta interacción no debe confundirse con la depredación, porque ninguna de las
 
 
 
-Para comprender bien este tema, es útil usar [este](https://raw.githack.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/main/presentacion/simulador_isoclinas.html) simulador que usamos en clase como guía de la presentación.  
+Para comprender bien este tema, es útil usar [este](https://rawcdn.githack.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/2026_2027/presentacion/simulador_isoclinas.html) simulador que usamos en clase como guía de la presentación.  
 
 
 
@@ -78,7 +78,7 @@ El **coeficiente de competencia interespecífica** (α) mide el efecto de un ind
 
 Volvamos a un ejemplo más cercano. Si en un territorio solo hay conejos, estos compiten entre sí por la hierba y, cuando son muchos, la población alcanza la capacidad de carga y deja de crecer. Si además hay liebres, que se alimentan de forma parecida, los conejos compiten también con ellas. Cuantas más liebres haya (mayor N₂) y cuanto más perjudique cada liebre a los conejos (mayor α), más se frena el crecimiento de la población de conejos. En términos del modelo, es como si las liebres se sumaran a los conejos para alcanzar la capacidad de carga.
 
-![Crecimiento de la especie 1 con y sin la especie 2](https://raw.githubusercontent.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/main/imagenes/fig1_crecimiento_con_competidor.svg)
+![Crecimiento de la especie 1 con y sin la especie 2](https://raw.githubusercontent.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/2026_2027/imagenes/fig1_crecimiento_con_competidor.svg)
 
 *Figura 1. Crecimiento de la especie 1 en ausencia de la especie 2 (línea discontinua) y en presencia de 35 individuos de la especie 2 (línea continua).*
 
@@ -154,7 +154,7 @@ Es la ecuación de una recta, del tipo y = ax + b, cuyas constantes son K₁ y �
 - Si N₂ = 0, entonces N₁ = K₁. En el ejemplo de clase, K₁ = 45, de modo que la recta corta el eje X en (45, 0).
 - Si N₁ = 0, entonces 0 = K₁ − αN₂ y, despejando, N₂ = K₁/α. La recta corta el eje Y en (0, K₁/α).
 
-![Isoclina de crecimiento cero de la especie 1](https://raw.githubusercontent.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/main/imagenes/fig2_isoclina_especie1.svg)
+![Isoclina de crecimiento cero de la especie 1](https://raw.githubusercontent.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/2026_2027/imagenes/fig2_isoclina_especie1.svg)
 
 *Figura 2. Isoclina de crecimiento cero de la especie 1 (K₁ = 45, α = 0,8). Por debajo de la recta (zona sombreada), N₁ crece; por encima, decrece.*
 
@@ -164,7 +164,7 @@ Por debajo de la isoclina se cumple que N₁ + αN₂ < K₁. Es decir, la suma 
 
 El coeficiente α modifica la isoclina. Si α aumenta, el corte con el eje Y (K₁/α) desciende y la recta se «tumba» hacia el eje X, mientras que el corte con el eje X (K₁) no cambia. Se reduce así la región situada bajo la recta, en la que la especie 1 crece. Con un α grande, unos pocos individuos de la especie 2 bastan para que N₁ + αN₂ supere K₁. Dicho de otra forma, la especie 1 solo puede crecer cuando la especie 2 es escasa.
 
-![Efecto de α sobre la isoclina de la especie 1](https://raw.githubusercontent.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/main/imagenes/fig3_efecto_alfa.svg)
+![Efecto de α sobre la isoclina de la especie 1](https://raw.githubusercontent.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/2026_2027/imagenes/fig3_efecto_alfa.svg)
 
 *Figura 3. Efecto de α sobre la isoclina de la especie 1 (K₁ = 45). Al aumentar α, el corte con el eje vertical (K₁/α) baja y la región de crecimiento se reduce, pero el corte con el eje horizontal sigue en K₁.*
 
@@ -192,7 +192,7 @@ Al superponer las dos isoclinas, el plano queda dividido en regiones:
 
 En cada punto, la combinación de ambas tendencias puede representarse como un vector que indica hacia dónde evolucionarán las dos poblaciones. La posición de las isoclinas depende de las capacidades de carga y de los coeficientes de competencia de cada especie. Según cómo se crucen, se obtienen distintas situaciones, que se corresponden con desenlaces observables en la naturaleza.
 
-![Las dos isoclinas superpuestas](https://raw.githubusercontent.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/main/imagenes/fig4_dos_isoclinas.svg)
+![Las dos isoclinas superpuestas](https://raw.githubusercontent.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/2026_2027/imagenes/fig4_dos_isoclinas.svg)
 
 *Figura 4. Las dos isoclinas superpuestas (K₁ = 100, α = 0,8, K₂ = 80, β = 1,25). Las flechas negras combinan el cambio de cada especie (horizontal para la especie 1, vertical para la especie 2) e indican hacia dónde evoluciona el sistema en cada región.*
 
@@ -204,7 +204,7 @@ Dos especies con nichos idénticos no pueden coexistir: una desplaza a la otra. 
 
 Imaginemos un territorio homogéneo en el que viven dos especies hipotéticas de conejo, una marrón y otra blanca. Ambas comen exactamente el mismo alimento, de modo que sus nichos se solapan al 100 % y sus coeficientes de competencia son iguales (α = β = 1). En estas condiciones, las isoclinas son paralelas y queda por encima la de la especie con mayor capacidad de carga.
 
-![Exclusión competitiva](https://raw.githubusercontent.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/main/imagenes/fig5_exclusion_competitiva.svg)
+![Exclusión competitiva](https://raw.githubusercontent.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/2026_2027/imagenes/fig5_exclusion_competitiva.svg)
 
 *Figura 5. Exclusión competitiva con nichos idénticos (α = β = 1, K₁ = 60, K₂ = 40). Izquierda: isoclinas paralelas y trayectoria desde el punto amarillo hasta el equilibrio estable (círculo negro), en el que solo queda el conejo marrón. Derecha: la misma trayectoria frente al tiempo.*
 
@@ -240,7 +240,7 @@ $$
 \alpha < \frac{K_1}{K_2} \qquad \text{y} \qquad \beta < \frac{K_2}{K_1}
 $$
 
-![Coexistencia](https://raw.githubusercontent.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/main/imagenes/fig6_coexistencia.svg)
+![Coexistencia](https://raw.githubusercontent.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/2026_2027/imagenes/fig6_coexistencia.svg)
 
 *Figura 6. Coexistencia con nichos parcialmente solapados (α = β = 0,55, K₁ = K₂ = 55). Izquierda: las isoclinas se cruzan en un equilibrio estable (círculo negro), al que llegan las trayectorias desde cualquier punto de partida. Derecha: evolución temporal desde el punto amarillo, con muchos conejos marrones y pocos blancos.*
 
@@ -264,7 +264,7 @@ $$
 \alpha > \frac{K_1}{K_2} \qquad \text{y} \qquad \beta > \frac{K_2}{K_1}
 $$
 
-![Coexistencia inestable](https://raw.githubusercontent.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/main/imagenes/fig7_coexistencia_inestable.svg)
+![Coexistencia inestable](https://raw.githubusercontent.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/2026_2027/imagenes/fig7_coexistencia_inestable.svg)
 
 *Figura 7. Coexistencia inestable (α = β = 1,35, K₁ = K₂ = 45). Izquierda: las isoclinas se cruzan en un equilibrio inestable (círculo blanco). La separatriz (línea discontinua) divide el plano en dos: las trayectorias que parten por debajo de ella acaban en el equilibrio en el que solo queda el conejo marrón, y las que parten por encima, en el que solo queda el blanco (círculos negros). Derecha: evolución temporal desde el punto amarillo, con algo más de conejos marrones que blancos.*
 
@@ -280,7 +280,7 @@ Este caso es el reverso de la coexistencia estable. Allí lo que impedía crecer
 
 ### 3.4 Síntesis
 
-Dos ideas resumen este tema. La primera es metodológica: la competencia interespecífica se estudia transformando los individuos de la especie competidora en individuos equivalentes de la propia, mediante el coeficiente de competencia, y añadiéndolos al freno de la ecuación logística. La segunda es ecológica: la coexistencia entre especies es estable cuando la competencia intraespecífica pesa más que la interespecífica. Cuando los nichos son idénticos, una especie excluye a la otra, y lo que observamos en la naturaleza son las consecuencias de esa exclusión más que la competencia en sí.
+Dos ideas resumen este tema. La primera es metodológica: la competencia interespecífica se estudia transformando los individuos de la especie competidora en individuos equivalentes de la propia, mediante el coeficiente de competencia, y añadiéndolos al freno de la ecuación logística. La segunda es ecológica: la coexistencia entre especies es estable cuando la competencia intraespecífica pesa más que la interespecífica. Si ocurre lo contrario en ambas especies, la coexistencia es inestable: una acaba excluyendo a la otra, y cuál de ellas gana depende de las abundancias de partida. Cuando los nichos son idénticos, una especie excluye a la otra, y lo que observamos en la naturaleza son las consecuencias de esa exclusión más que la competencia en sí.
 
 De esta segunda idea se desprende una lectura más general: la estabilidad de un sistema de especies descansa en la autocontención, es decir, en que cada población esté limitada sobre todo por sí misma.
 
@@ -289,7 +289,7 @@ De esta segunda idea se desprende una lectura más general: la estabilidad de un
 
 ****
 
-[Aquí](https://github.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/archive/refs/tags/2025_2026.zip) puedes descargar un archivo .zip que contiene este guión en formato html y todo el material que incluye.
+[Aquí](https://github.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/archive/refs/tags/2026_2027.zip) puedes descargar un archivo .zip que contiene este guión en formato html y todo el material que incluye.
 
 ****
 Haz click [aquí](https://github.com/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa/releases) para ver cómo ha cambiado este guión en los distintos cursos académicos.
